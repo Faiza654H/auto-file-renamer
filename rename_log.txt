@@ -1,0 +1,15 @@
+[2025-12-07 21:28:22] INFO: Scanned folder: C:\AutoRename-College-Files\sample_files
+[2025-12-07 21:28:22] INFO: Found 9 supported files, 0 unsupported files skipped
+[2025-12-07 21:29:41] SESSION START: Processing folder "C:\AutoRename-College-Files\sample_files"
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\Assignment_final_copy(2).txt" -> "C:\AutoRename-College-Files\sample_files\MISC_Assignment002.txt" [SUCCESS]
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\class notes (1).txt" -> "C:\AutoRename-College-Files\sample_files\MISC_Assignment001.txt" [SUCCESS]
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\HW3 final FINAL.txt" -> "C:\AutoRename-College-Files\sample_files\MISC_Assignment003.txt" [SUCCESS]
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\New doc (7).txt" -> "C:\AutoRename-College-Files\sample_files\MISC_Assignment007.txt" [SUCCESS]
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\Notes lecture 5 chapter 3.txt" -> "C:\AutoRename-College-Files\sample_files\MISC_Notes_Unit05.txt" [SUCCESS]
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\Project (1).txt" -> "C:\AutoRename-College-Files\sample_files\MISC_Assignment001.txt" [SUCCESS]
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\README.md" -> "C:\AutoRename-College-Files\sample_files\MISC_File_001.md" [SUCCESS]
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\Screen Shot 2025-01-15.txt" -> "C:\AutoRename-College-Files\sample_files\MISC_Screenshot_2025.txt" [SUCCESS]
+[2025-12-07 21:29:41] RENAME: "C:\AutoRename-College-Files\sample_files\Screenshot 2025-06-12 (3).txt" -> "C:\AutoRename-College-Files\sample_files\MISC_Assignment003.txt" [SUCCESS]
+[2025-12-07 21:29:41] SUMMARY: 9 successful, 0 failed, 0 skipped (Total: 9)
+--------------------------------------------------------------------------------
+[2025-12-07 21:29:41] SESSION END

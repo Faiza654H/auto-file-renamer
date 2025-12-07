@@ -1,0 +1,66 @@
+{
+  "subjects": [
+    "CS101",
+    "MATH201",
+    "ENG102",
+    "PHYS150",
+    "HIST220",
+    "MISC"
+  ],
+  "patterns": {
+    "assignment": [
+      "Assignment.*",
+      ".*final.*",
+      ".*_copy\\(\\d+\\).*",
+      ".*\\(\\d+\\)\\..*",
+      "HW\\d+.*",
+      "homework.*"
+    ],
+    "notes": [
+      "Notes.*",
+      ".*lecture.*",
+      ".*class.*",
+      ".*chapter.*",
+      ".*unit.*"
+    ],
+    "screenshot": [
+      "Screenshot \\d{4}-\\d{2}-\\d{2}.*",
+      "Screen Shot.*",
+      "Capture.*"
+    ]
+  },
+  "formats": {
+    "assignment": "{subject}_Assignment{number:03d}.{ext}",
+    "notes": "{subject}_Notes_Unit{number:02d}.{ext}",
+    "screenshot": "{subject}_Screenshot_{number:03d}.{ext}",
+    "default": "{subject}_File_{number:03d}.{ext}"
+  },
+  "options": {
+    "default_subject": "MISC",
+    "start_number": 1,
+    "log_file": "rename_log.txt",
+    "max_log_size_mb": 10,
+    "supported_extensions": [
+      ".txt",
+      ".pdf",
+      ".docx",
+      ".doc",
+      ".pptx",
+      ".ppt",
+      ".xlsx",
+      ".xls",
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".gif",
+      ".md",
+      ".py",
+      ".java",
+      ".cpp",
+      ".c",
+      ".html",
+      ".css",
+      ".js"
+    ]
+  }
+}

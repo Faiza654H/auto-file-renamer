@@ -1,0 +1,14 @@
+# Python dependencies for Auto-Rename College Files
+
+# Property-based testing library
+hypothesis>=6.0.0
+
+# No other external dependencies required for core functionality
+# The application uses only Python standard library modules:
+# - os (file operations)
+# - re (regex pattern matching)
+# - json (configuration management)
+# - argparse (CLI argument parsing)
+# - logging (logging functionality)
+# - pathlib (path operations)
+# - datetime (timestamps)
